@@ -3,10 +3,17 @@
   "displayName": "Do Try Visit",
   "version": "1.0.0",
   "description": "Where to eat and drink, what to see and what to do in cities around the world, from Do Try Visit's rankings and city guides: its connector, with skills for finding somewhere to eat, planning a day in a neighbourhood and a first day in a city.",
-  "author": { "name": "Do Try Visit", "url": "https://dotryvisit.com" },
+  "author": {
+    "name": "Do Try Visit",
+    "url": "https://dotryvisit.com"
+  },
   "homepage": "https://dotryvisit.com",
+  "repository": "https://github.com/dotryvisit/claude-plugin",
+  "documentationUrl": "https://mcp.dotryvisit.com/",
+  "supportUrl": "https://github.com/dotryvisit/claude-plugin/issues",
   "license": "MIT",
   "keywords": ["travel", "cities", "restaurants", "sights", "things to do"],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://dotryvisit.com/privacy"
+  "privacyPolicyUrl": "https://dotryvisit.com/privacy",
+  "termsOfServiceUrl": "https://dotryvisit.com/terms"
 }
