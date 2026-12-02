@@ -1,0 +1,12 @@
+{
+  "name": "do-try-visit",
+  "displayName": "Do Try Visit",
+  "version": "1.0.0",
+  "description": "Where to eat and drink, what to see and what to do in cities around the world, from Do Try Visit's rankings and city guides: its connector, with skills for finding somewhere to eat, planning a day in a neighbourhood and a first day in a city.",
+  "author": { "name": "Do Try Visit", "url": "https://dotryvisit.com" },
+  "homepage": "https://dotryvisit.com",
+  "license": "MIT",
+  "keywords": ["travel", "cities", "restaurants", "sights", "things to do"],
+  "icon": "./icon.png",
+  "privacyPolicyUrl": "https://dotryvisit.com/privacy"
+}

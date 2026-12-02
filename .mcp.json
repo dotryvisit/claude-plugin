@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "do-try-visit": {
+      "type": "http",
+      "url": "https://mcp.dotryvisit.com/mcp"
+    }
+  }
+}
